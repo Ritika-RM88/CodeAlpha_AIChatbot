@@ -5,8 +5,10 @@ Built as part of the CodeAlpha Java Programming Internship.
 
 ## How to Run
 
+```
 javac Chatbot.java
 java Chatbot
+```
 
 
 ## Author
